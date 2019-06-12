@@ -4,7 +4,7 @@ Welcome to the DeepJetCore wiki!
 
 * The DeepJet Framework presents a machine learning environment to train Deep Neural Networks for a set of tasks including but not limited to jet classification.
 
-* The details for this package have been provided in a [talk at the IML Meeting](https://indico.cern.ch/event/668017/contributions/2947024/) and in [various posters and talks](https://indico.cern.ch/event/668017/contributions/2947024/)
+* The details for this package have been provided in a [talk at the IML Meeting](https://indico.cern.ch/event/668017/contributions/2947024/) and in [various posters and talks](https://drive.google.com/drive/folders/1l8Hu34hMYNc-YdgpCoAuqMzQ-qa5eCSJ?usp=sharing)
 
 ### Stable Release
 
